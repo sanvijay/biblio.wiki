@@ -2,6 +2,6 @@ Elements are the items that appear on the html page. Using biblio you can find a
 
 **Button**
 `
-current_page.buttons.get("Save").click; # clicks the Button
-current_page.buttons.get("Save").element; # returns the Button element
+    current_page.buttons.get("Save").click;    # clicks the Button
+    current_page.buttons.get("Save").element;  # returns the Button element
 `
