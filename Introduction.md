@@ -1,8 +1,10 @@
 Biblio - Document the web page, Wrapper of Selenium.
 
+***
+
 How to create page-object class for a web page.?
 
-search_page.java
+_search_page.java_
 ```
 package com.google.pages;
 
@@ -25,7 +27,9 @@ public class GoogleSearchPage extends pageBase {
 
 ```
 
-google_search_page.xml
+***
+
+_google_search_page.xml_
 ```
 <?xml version="1.0"?>
 <body>
@@ -33,7 +37,9 @@ google_search_page.xml
 </body>
 ```
 
-search_test_case.java
+***
+
+_search_test_case.java_
 ```
 package com.google.tests;
 
