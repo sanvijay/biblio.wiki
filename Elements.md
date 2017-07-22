@@ -3,7 +3,7 @@ Elements are the items that appear on the html page. Using biblio you can find a
 **Button**
 ```
 current_page.buttons.get("save").click();    # clicks the Button
-current_page.buttons.get("save").element;  # returns the Button element
+current_page.buttons.get("save").element;    # returns the Button element
 ```
 
 You can locate a Button by providing one or more of the following values:
